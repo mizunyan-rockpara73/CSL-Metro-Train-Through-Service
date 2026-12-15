@@ -18,5 +18,5 @@ using System.Runtime.InteropServices;
 [assembly: Guid("8f4a2c1e-7b9d-4e3a-9c5f-1a2b3c4d5e6f")]
 
 // アセンブリのバージョン情報（新しいVisual Studioの決定論的ビルドエラーを防ぐため固定値指定）
-[assembly: AssemblyVersion("1.0.3.0")]
-[assembly: AssemblyFileVersion("1.0.3.0")]
+[assembly: AssemblyVersion("1.0.4.0")]
+[assembly: AssemblyFileVersion("1.0.4.0")]
