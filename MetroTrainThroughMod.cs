@@ -115,6 +115,9 @@ namespace MetroTrainThroughMod
                     Debug.LogError("[MetroTrainThroughMod] TransportTool patch error: " + ex);
                 }
 
+                // Metro駅での複数ホーム選択＆クロス駅の下層ホーム対応
+                MetroStationPlatformPatch.Apply(harmony);
+
                 // 3. NetInfo.Lane.CheckType を安全にパッチ（メトロ地下駅レーンでのTrain弾き防止）
                 try
                 {
